@@ -1,0 +1,68 @@
+@charset "UTF-8"
+
+@media screen (max-width: 780px){
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    min-height: 100vh;
+    display: flex;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+.menu{
+    border-radius: 7px;
+}
+
+.img1{
+    border-radius: 150px;
+}
+
+.card{
+
+padding: 10px;
+border-radius: 10px;
+display: flex;
+height: 100%;
+width: 300%;
+box-shadow: 6px 6px 6px rgba(215, 192, 167, 0.685);
+flex-direction: column;
+}
+
+.info{
+    border-radius: 7px;
+}
+
+.btn{
+    padding:  5px;
+    width: 100%;
+    border-radius: 7px;
+    margin-top: 3%;
+    height: 20px;
+}
+
+.card2{
+    flex-direction: column;
+    padding: 10px;
+   border-radius: 10px;
+   display: flex;
+   margin-top: 10px;
+   width: 300px;
+   box-shadow: 5px 5px 5px rgba(215, 192, 167, 0.521);
+
+}
+
+.info2{
+    border-radius: 7px;
+    height: 100%;
+}
+
+}
